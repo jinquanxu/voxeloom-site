@@ -208,6 +208,66 @@
   ]
  },
  {
+  "name": "Alexandra Palace",
+  "slug": "alexandra-palace",
+  "summary": "The whole of Alexandra Palace, on its hill in north London, in real LEGO parts, about 1.8 meters wide. The south front has its great gable and round rose window between two long wings with columns below and arched windows above. The big gray roof stands under a blue steel frame, with a green dome on either side, a tower at each corner and the tall television mast. In front are the terrace, the blue-edged steps, and a road with a red double-decker bus; behind, the north front with its own gable. The roofs and the upper floors lift off to show the rooms. In the Great Hall, a concert is under way before the great organ. To the west are the Palm Court, a fair, a garden with a fountain, and a concert room; to the east, another glazed court, the ice rink with its skaters, and the theater with its stage and balcony. Upstairs, a banquet is laid in one wing, and two early BBC television studios are at work in the other.",
+  "width": 224,
+  "depth": 112,
+  "courses": 84,
+  "shots": [
+   "/img/alexandra-palace/turn-0.webp",
+   "/img/alexandra-palace/turn-1.webp",
+   "/img/alexandra-palace/turn-2.webp",
+   "/img/alexandra-palace/turn-3.webp"
+  ],
+  "size": "Full model",
+  "sizes": [
+   {
+    "slug": "alexandra-palace",
+    "size": "Full model"
+   },
+   {
+    "slug": "alexandra-palace-facade",
+    "size": "Fa\u00e7ade"
+   }
+  ],
+  "choice": "versions",
+  "kind": "Landmarks",
+  "kinds": [
+   "Landmarks"
+  ]
+ },
+ {
+  "name": "Alexandra Palace (Fa\u00e7ade)",
+  "slug": "alexandra-palace-facade",
+  "summary": "Alexandra Palace (Fa\u00e7ade) in real LEGO parts: the south front of the palace on its hill in north London, about 1.8 meters wide. At its center, the great gable with its round rose window and bands of red brick, before a big gray roof under a blue steel frame. On either side, a long wing with a row of columns below and arched windows above, and a green dome with white ribs. A tower stands at each end, the right one carrying the tall television mast. In front, the terrace with its blue lamp posts and visitors, two flights of blue-edged steps, green banks, and a road with cars, a red double-decker bus, trees and flowers. The back is a plain wall, so it sits neatly on a long shelf or against a wall.",
+  "width": 224,
+  "depth": 36,
+  "courses": 84,
+  "shots": [
+   "/img/alexandra-palace-facade/turn-0.webp",
+   "/img/alexandra-palace-facade/turn-1.webp",
+   "/img/alexandra-palace-facade/turn-2.webp",
+   "/img/alexandra-palace-facade/turn-3.webp"
+  ],
+  "size": "Fa\u00e7ade",
+  "sizes": [
+   {
+    "slug": "alexandra-palace",
+    "size": "Full model"
+   },
+   {
+    "slug": "alexandra-palace-facade",
+    "size": "Fa\u00e7ade"
+   }
+  ],
+  "choice": "versions",
+  "kind": "Fa\u00e7ades",
+  "kinds": [
+   "Fa\u00e7ades"
+  ]
+ },
+ {
   "name": "The Performing Arts Hall",
   "slug": "performing-arts-hall",
   "summary": "The Performing Arts Hall in real LEGO parts: a college's center for music, theater and dance. Five granite columns stand before warm yellow brick and two tall arched glass doorways, under a stone entablature and a square brick tower with a gray-shingled belvedere. A long wing with five gabled dormers runs off to one side and a big gabled wing to the other, with dark green window frames, globe lamps, young trees and red shrubs in front. Around back, the stage door, a loading dock and the parking lot. Inside, an evening of performances: a recital hall with a concert grand, a violinist and a cellist on stage before raked rows of listeners; a black-box theater mid-rehearsal under its lighting rig; a dance studio with its mirror wall, barre and dancers; practice rooms and a green room; and in the lobby the box office beside a glass case of relics from the college's first building. The roofs, the upper floors and the tower lift off to show the rooms.",
@@ -730,6 +790,24 @@
   "kind": "Churches",
   "kinds": [
    "Churches"
+  ]
+ },
+ {
+  "name": "The Blackbird",
+  "slug": "the-blackbird",
+  "summary": "The Blackbird in real LEGO parts: the famous SR-71 spy plane in level flight, more than 90 centimeters from the probe on its nose to its tail. It has the long, sharp-edged nose, the smoked-glass cockpits, the two big engines with gray spikes in front and an orange glow behind, and the twin fins leaning in toward each other. Two clear pillars hold it over a small piece of the world below: deep blue sea, a sandy shore, green land and white clouds. A gift for a pilot, a veteran, an engineer, or anyone who still looks up when a plane goes over.",
+  "width": 60,
+  "depth": 116,
+  "courses": 25,
+  "shots": [
+   "/img/the-blackbird/turn-0.webp",
+   "/img/the-blackbird/turn-1.webp",
+   "/img/the-blackbird/turn-2.webp",
+   "/img/the-blackbird/turn-3.webp"
+  ],
+  "kind": "Aircraft",
+  "kinds": [
+   "Aircraft"
   ]
  }
 ]

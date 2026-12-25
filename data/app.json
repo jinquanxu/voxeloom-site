@@ -6,7 +6,8 @@
   "Landmarks",
   "Schools & colleges",
   "Farms & country",
-  "Fa\u00e7ades"
+  "Fa\u00e7ades",
+  "Aircraft"
  ],
  "sets": [
   "rhode-island-state-house",
@@ -18,6 +19,8 @@
   "carrie-tower",
   "carrie-tower-small",
   "stone-civic-hall",
+  "alexandra-palace",
+  "alexandra-palace-facade",
   "performing-arts-hall",
   "granite-auditorium-facade",
   "high-school-facade",
@@ -42,7 +45,8 @@
   "cathedral-of-saints-peter-and-paul-facade",
   "st-lukes-east-greenwich",
   "trinity-church-newport",
-  "the-lantern-church"
+  "the-lantern-church",
+  "the-blackbird"
  ],
  "checked": "13 September 2026"
 }

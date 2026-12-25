@@ -25,7 +25,7 @@
     && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // The gallery page sorts its cards by the kind of place, in this order.
-  var KINDS = ["Homes", "Lighthouses", "Churches", "Landmarks", "Schools & colleges", "Farms & country", "Fa\u00e7ades"];
+  var KINDS = ["Homes", "Lighthouses", "Churches", "Landmarks", "Schools & colleges", "Farms & country", "Fa\u00e7ades", "Aircraft"];
 
   fetch('/data/samples.json').then(function (r) { return r.json(); }).then(function (all) {
     var shown = featured ? all.slice(0, 3) : all;
