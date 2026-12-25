@@ -809,5 +809,23 @@
   "kinds": [
    "Aircraft"
   ]
+ },
+ {
+  "name": "The Shuttle Carrier",
+  "slug": "the-shuttle-carrier",
+  "summary": "The Shuttle Carrier in real LEGO parts: the silver Boeing 747 of the 1970s with a Space Shuttle riding on its back, out on the apron for everyone to see. The 747 has its raised upper deck, a red, white and blue stripe from nose to tail, four engines under its swept wings, and the two extra fins it was given for the job. The Shuttle stands over it on three struts, white above and black below, with a smooth cone over its engines for the flight. Around them are 110 tiny visitors in the colors of the day, all at the same scale as the aircraft. A gift for a pilot, an engineer, or anyone who remembers seeing it go over.",
+  "width": 72,
+  "depth": 92,
+  "courses": 25,
+  "shots": [
+   "/img/the-shuttle-carrier/turn-0.webp",
+   "/img/the-shuttle-carrier/turn-1.webp",
+   "/img/the-shuttle-carrier/turn-2.webp",
+   "/img/the-shuttle-carrier/turn-3.webp"
+  ],
+  "kind": "Aircraft",
+  "kinds": [
+   "Aircraft"
+  ]
  }
 ]
