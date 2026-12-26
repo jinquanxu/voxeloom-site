@@ -347,6 +347,24 @@
   ]
  },
  {
+  "name": "The Louvre",
+  "slug": "louvre",
+  "summary": "The Louvre in Paris in real LEGO parts, an original design about 77 centimeters wide. The great glass pyramid stands in its courtyard with three small ones around it, between dark pools with fountains playing. Lift it off to find the turning stair and the visitors inside. Behind it is the palace: the clock pavilion with its columns, statues and square slate dome, and a wing on either side with an open arcade, a terrace and a row of dormer windows. A gift for anyone who loves Paris, or art, or both. The back is a plain wall, so it sits neatly on a shelf or against a wall.",
+  "width": 96,
+  "depth": 67,
+  "courses": 43,
+  "shots": [
+   "/img/louvre/turn-0.webp",
+   "/img/louvre/turn-1.webp",
+   "/img/louvre/turn-2.webp",
+   "/img/louvre/turn-3.webp"
+  ],
+  "kind": "Landmarks",
+  "kinds": [
+   "Landmarks"
+  ]
+ },
+ {
   "name": "The Performing Arts Hall",
   "slug": "performing-arts-hall",
   "summary": "The Performing Arts Hall in real LEGO parts: a college's center for music, theater and dance. Five granite columns stand before warm yellow brick and two tall arched glass doorways, under a stone entablature and a square brick tower with a gray-shingled belvedere. A long wing with five gabled dormers runs off to one side and a big gabled wing to the other, with dark green window frames, globe lamps, young trees and red shrubs in front. Around back, the stage door, a loading dock and the parking lot. Inside, an evening of performances: a recital hall with a concert grand, a violinist and a cellist on stage before raked rows of listeners; a black-box theater mid-rehearsal under its lighting rig; a dance studio with its mirror wall, barre and dancers; practice rooms and a green room; and in the lobby the box office beside a glass case of relics from the college's first building. The roofs, the upper floors and the tower lift off to show the rooms.",
