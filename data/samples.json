@@ -268,6 +268,36 @@
   ]
  },
  {
+  "name": "The White House",
+  "slug": "white-house",
+  "summary": "The main house of the White House in real LEGO parts, inside and out, about 70 centimeters wide. The north front has its great columned portico, tall windows under pointed and curved hoods, a fountain and a long bed of red flowers. The ground falls away to the south lawn, where the round portico stands with its balcony, a stair on either side, a second fountain and the Rose Garden. The roof and the upper floors lift off to show the rooms. On the ground floor are the library, the oval Diplomatic Reception Room and the kitchen. Above them, couples dance to the piano in the East Room, the Green, Blue and Red Rooms stand in a row, and the State Dining Room is laid for a dinner. At the top are the Lincoln Bedroom, the Yellow Oval Room and the family's own rooms. The flag flies over it all.",
+  "width": 88,
+  "depth": 92,
+  "courses": 34,
+  "shots": [
+   "/img/white-house/turn-0.webp",
+   "/img/white-house/turn-1.webp",
+   "/img/white-house/turn-2.webp",
+   "/img/white-house/turn-3.webp"
+  ],
+  "size": "Full model",
+  "sizes": [
+   {
+    "slug": "white-house",
+    "size": "Full model"
+   },
+   {
+    "slug": "white-house-facade",
+    "size": "Fa\u00e7ade"
+   }
+  ],
+  "choice": "versions",
+  "kind": "Landmarks",
+  "kinds": [
+   "Landmarks"
+  ]
+ },
+ {
   "name": "The White House (Fa\u00e7ade)",
   "slug": "white-house-facade",
   "summary": "The north front of the White House in real LEGO parts, as you see it from Pennsylvania Avenue. Four tall round columns with scrolls at their heads carry the great portico, with the front door under its fanlight behind them and the big lantern hanging above. Either side, tall windows stand under pointed and curved hoods, with a balustrade along the roof, the chimneys, and the flag flying over it all. In front are the clipped hedge, the fountain in its round pool, a long bed of red flowers edged in white, and a big shade tree. The back is a plain wall, so it sits neatly on a shelf or against a wall.",
@@ -280,6 +310,18 @@
    "/img/white-house-facade/turn-2.webp",
    "/img/white-house-facade/turn-3.webp"
   ],
+  "size": "Fa\u00e7ade",
+  "sizes": [
+   {
+    "slug": "white-house",
+    "size": "Full model"
+   },
+   {
+    "slug": "white-house-facade",
+    "size": "Fa\u00e7ade"
+   }
+  ],
+  "choice": "versions",
   "kind": "Fa\u00e7ades",
   "kinds": [
    "Fa\u00e7ades",

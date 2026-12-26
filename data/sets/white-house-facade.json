@@ -872,5 +872,17 @@
   "There is room behind the front to run the wiring to the windows and the lantern in the portico.",
   "A light kit is bought separately and never appears in the parts list. Press Lights on to see the model after dark."
  ],
- "ask": "https://studio.voxeloom.com/quote?subject=The%20White%20House%20%28Fa%C3%A7ade%29%2C%20as%20in%20your%20gallery"
+ "ask": "https://studio.voxeloom.com/quote?subject=The%20White%20House%2C%20fa%C3%A7ade%2C%20as%20in%20your%20gallery&size=facade",
+ "size": "Fa\u00e7ade",
+ "sizes": [
+  {
+   "slug": "white-house",
+   "size": "Full model"
+  },
+  {
+   "slug": "white-house-facade",
+   "size": "Fa\u00e7ade"
+  }
+ ],
+ "choice": "versions"
 }
