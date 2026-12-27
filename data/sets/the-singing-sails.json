@@ -26,11 +26,11 @@
  "facts": [
   [
    "Size",
-   "80 \u00d7 64 studs"
+   "80 \u00d7 64 studs \u00b7 25.2 \u00d7 20.2 in (64 \u00d7 51 cm)"
   ],
   [
    "Height",
-   "30 courses"
+   "30 courses \u00b7 about 11 in (28 cm)"
   ],
   [
    "Pieces",
@@ -42,11 +42,11 @@
   ],
   [
    "Estimate",
-   "$1,684.76"
+   "About $1,700"
   ],
   [
    "Built from",
-   "Real LEGO parts, every one on Pick a Brick"
+   "Real LEGO parts, every one on Pick a Brick (checked 13 September 2026)"
   ]
  ],
  "parts": [
@@ -758,5 +758,5 @@
   "The shells are hollow behind their glass, so there is room to run the wiring to the three front windows.",
   "A light kit is bought separately and never appears in the parts list. Press Lights on to see the model after dark."
  ],
- "ask": "https://studio.voxeloom.com/quote?subject=The%20Singing%20Sails%20%28Fa%C3%A7ade%29%2C%20as%20in%20your%20gallery"
+ "ask": "https://studio.voxeloom.com/quote?subject=The%20Singing%20Sails%20%28Fa%C3%A7ade%29%2C%20as%20in%20your%20gallery&size=facade"
 }
