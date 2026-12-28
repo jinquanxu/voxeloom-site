@@ -37,19 +37,19 @@
   ],
   [
    "Pieces",
-   "3,393"
+   "3,390"
   ],
   [
    "Different pieces",
-   "225"
+   "227"
   ],
   [
    "Estimate",
-   "About $1,100"
+   "About $1,150"
   ],
   [
    "Built from",
-   "Real LEGO parts, every one on Pick a Brick (checked 13 September 2026)"
+   "Real LEGO parts, every one on Pick a Brick (checked 28 December 2026)"
   ]
  ],
  "parts": [
@@ -228,12 +228,6 @@
    "swatch": "#969696"
   },
   {
-   "count": 36,
-   "piece": "Plate 1x1 Round with 3 Leaves",
-   "color": "Green",
-   "swatch": "#00852b"
-  },
-  {
    "count": 34,
    "piece": "Window 1x2x3 without Sill",
    "color": "White",
@@ -270,22 +264,16 @@
    "swatch": "#aa7d55"
   },
   {
-   "count": 28,
-   "piece": "Plant Leaves 4x3",
-   "color": "Green",
-   "swatch": "#00852b"
-  },
-  {
-   "count": 27,
-   "piece": "Plate 1x1 Round with 3 Leaves",
-   "color": "Dark Green",
-   "swatch": "#00451a"
-  },
-  {
    "count": 26,
    "piece": "Brick 1x1",
    "color": "White",
    "swatch": "#f4f4f4"
+  },
+  {
+   "count": 26,
+   "piece": "Plate 1x1 Round with 3 Leaves",
+   "color": "Green",
+   "swatch": "#00852b"
   },
   {
    "count": 26,
@@ -318,6 +306,12 @@
    "swatch": "#d7ba8c"
   },
   {
+   "count": 23,
+   "piece": "Plate 1x1 Round with 3 Leaves",
+   "color": "Dark Green",
+   "swatch": "#00451a"
+  },
+  {
    "count": 22,
    "piece": "Tile 1x2 with Groove",
    "color": "Light Bluish Gray",
@@ -348,16 +342,16 @@
    "swatch": "#352100"
   },
   {
+   "count": 20,
+   "piece": "Brick 1x1x3",
+   "color": "White",
+   "swatch": "#f4f4f4"
+  },
+  {
    "count": 19,
    "piece": "Plate 1x1 with 5 Petals",
    "color": "Red",
    "swatch": "#b40000"
-  },
-  {
-   "count": 18,
-   "piece": "Brick 1x1x3",
-   "color": "White",
-   "swatch": "#f4f4f4"
   },
   {
    "count": 18,
@@ -376,6 +370,12 @@
    "piece": "Tile 1x1 Round with Groove",
    "color": "Pearl Gold",
    "swatch": "#aa7f2e"
+  },
+  {
+   "count": 17,
+   "piece": "Plant Leaves 4x3",
+   "color": "Green",
+   "swatch": "#00852b"
   },
   {
    "count": 17,
@@ -422,6 +422,12 @@
   {
    "count": 16,
    "piece": "Plate 1x1 Round",
+   "color": "Green",
+   "swatch": "#00852b"
+  },
+  {
+   "count": 16,
+   "piece": "Plate 1x1 Round",
    "color": "Pearl Gold",
    "swatch": "#aa7f2e"
   },
@@ -430,12 +436,6 @@
    "piece": "Plate 1x4",
    "color": "Reddish Brown",
    "swatch": "#5f3109"
-  },
-  {
-   "count": 13,
-   "piece": "Plant Leaves 4x3",
-   "color": "Dark Green",
-   "swatch": "#00451a"
   },
   {
    "count": 13,
@@ -488,8 +488,8 @@
   {
    "count": 10,
    "piece": "Plate 1x1 with 5 Petals",
-   "color": "Yellow",
-   "swatch": "#fac80a"
+   "color": "Green",
+   "swatch": "#00852b"
   },
   {
    "count": 10,
@@ -526,6 +526,12 @@
    "piece": "Tile 1x1 with Groove",
    "color": "Reddish Brown",
    "swatch": "#5f3109"
+  },
+  {
+   "count": 9,
+   "piece": "Plate 1x1 with 5 Petals",
+   "color": "Yellow",
+   "swatch": "#fac80a"
   },
   {
    "count": 9,
@@ -601,12 +607,6 @@
   },
   {
    "count": 7,
-   "piece": "Plant Leaves 4x3",
-   "color": "Olive Green",
-   "swatch": "#77774e"
-  },
-  {
-   "count": 7,
    "piece": "Brick 1x1",
    "color": "Black",
    "swatch": "#1b2a34"
@@ -631,6 +631,12 @@
   },
   {
    "count": 6,
+   "piece": "Plant Leaves 4x3",
+   "color": "Dark Green",
+   "swatch": "#00451a"
+  },
+  {
+   "count": 6,
    "piece": "Brick 2x4",
    "color": "Dark Green",
    "swatch": "#00451a"
@@ -646,12 +652,6 @@
    "piece": "Tile 1x1 with Groove",
    "color": "Light Bluish Gray",
    "swatch": "#969696"
-  },
-  {
-   "count": 6,
-   "piece": "Plate 1x1 Round with 3 Leaves",
-   "color": "Olive Green",
-   "swatch": "#77774e"
   },
   {
    "count": 6,
@@ -739,6 +739,18 @@
   },
   {
    "count": 4,
+   "piece": "Plant Leaves 4x3",
+   "color": "Olive Green",
+   "swatch": "#77774e"
+  },
+  {
+   "count": 4,
+   "piece": "Plate 1x1 with 5 Petals",
+   "color": "Dark Green",
+   "swatch": "#00451a"
+  },
+  {
+   "count": 4,
    "piece": "Brick 2x4",
    "color": "Tan",
    "swatch": "#d7ba8c"
@@ -799,6 +811,12 @@
   },
   {
    "count": 4,
+   "piece": "Brick 1x1 Round with Hollow Stud",
+   "color": "White",
+   "swatch": "#f4f4f4"
+  },
+  {
+   "count": 4,
    "piece": "Tile 1x2 with Groove",
    "color": "Dark Bluish Gray",
    "swatch": "#646464"
@@ -808,6 +826,12 @@
    "piece": "Tile 1x1 with Groove",
    "color": "Tan",
    "swatch": "#d7ba8c"
+  },
+  {
+   "count": 4,
+   "piece": "Plate 1x1 Round with 3 Leaves",
+   "color": "Olive Green",
+   "swatch": "#77774e"
   },
   {
    "count": 4,
@@ -844,12 +868,6 @@
    "piece": "Brick 1x10",
    "color": "Dark Bluish Gray",
    "swatch": "#646464"
-  },
-  {
-   "count": 4,
-   "piece": "Plate 1x1 Round",
-   "color": "Green",
-   "swatch": "#00852b"
   },
   {
    "count": 4,
@@ -907,6 +925,18 @@
   },
   {
    "count": 3,
+   "piece": "Plate 2x6",
+   "color": "Medium Nougat",
+   "swatch": "#aa7d55"
+  },
+  {
+   "count": 3,
+   "piece": "Plate 6x6",
+   "color": "Green",
+   "swatch": "#00852b"
+  },
+  {
+   "count": 3,
    "piece": "Plate 1x1 Round",
    "color": "Dark Red",
    "swatch": "#720012"
@@ -928,6 +958,12 @@
    "piece": "Brick 1x1x3",
    "color": "Tan",
    "swatch": "#d7ba8c"
+  },
+  {
+   "count": 2,
+   "piece": "Plate 2x2 Round with 1 Center Stud",
+   "color": "Light Bluish Gray",
+   "swatch": "#969696"
   },
   {
    "count": 2,
@@ -1105,18 +1141,6 @@
   },
   {
    "count": 2,
-   "piece": "Plate 6x6",
-   "color": "Dark Green",
-   "swatch": "#00451a"
-  },
-  {
-   "count": 2,
-   "piece": "Brick 1x1x6 Round with Square Base",
-   "color": "White",
-   "swatch": "#f4f4f4"
-  },
-  {
-   "count": 2,
    "piece": "Plate 1x10",
    "color": "Green",
    "swatch": "#00852b"
@@ -1126,6 +1150,12 @@
    "piece": "Plate 1x1 Round",
    "color": "Dark Bluish Gray",
    "swatch": "#646464"
+  },
+  {
+   "count": 2,
+   "piece": "Brick 2x2 Round Reinforced",
+   "color": "Light Bluish Gray",
+   "swatch": "#969696"
   },
   {
    "count": 2,
@@ -1156,12 +1186,6 @@
    "piece": "Tile 2x4",
    "color": "Sand Blue",
    "swatch": "#70819a"
-  },
-  {
-   "count": 1,
-   "piece": "Plate 2x12",
-   "color": "Medium Nougat",
-   "swatch": "#aa7d55"
   },
   {
    "count": 1,
@@ -1328,12 +1352,6 @@
   {
    "count": 1,
    "piece": "Plate 2x6",
-   "color": "Medium Nougat",
-   "swatch": "#aa7d55"
-  },
-  {
-   "count": 1,
-   "piece": "Plate 2x6",
    "color": "Dark Brown",
    "swatch": "#352100"
   },
@@ -1346,12 +1364,6 @@
   {
    "count": 1,
    "piece": "Plate 2x10",
-   "color": "Green",
-   "swatch": "#00852b"
-  },
-  {
-   "count": 1,
-   "piece": "Plate 6x6",
    "color": "Green",
    "swatch": "#00852b"
   },
