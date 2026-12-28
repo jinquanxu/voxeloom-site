@@ -45,19 +45,19 @@
   ],
   [
    "Pieces",
-   "6,846"
+   "6,867"
   ],
   [
    "Different pieces",
-   "381"
+   "380"
   ],
   [
    "Estimate",
-   "About $2,250"
+   "About $2,400"
   ],
   [
    "Built from",
-   "Real LEGO parts, every one on Pick a Brick (checked 13 September 2026)"
+   "Real LEGO parts, every one on Pick a Brick (checked 28 December 2026)"
   ]
  ],
  "parts": [
@@ -236,6 +236,12 @@
    "swatch": "#969696"
   },
   {
+   "count": 58,
+   "piece": "Plate 1x1 Round",
+   "color": "Green",
+   "swatch": "#00852b"
+  },
+  {
    "count": 54,
    "piece": "Tile 1x8",
    "color": "White",
@@ -264,12 +270,6 @@
    "piece": "Brick 2x2",
    "color": "White",
    "swatch": "#f4f4f4"
-  },
-  {
-   "count": 46,
-   "piece": "Plate 1x1 Round with 3 Leaves",
-   "color": "Olive Green",
-   "swatch": "#77774e"
   },
   {
    "count": 46,
@@ -326,6 +326,12 @@
    "swatch": "#969696"
   },
   {
+   "count": 37,
+   "piece": "Plate 1x1 Round with 3 Leaves",
+   "color": "Olive Green",
+   "swatch": "#77774e"
+  },
+  {
    "count": 36,
    "piece": "Brick 1x8",
    "color": "White",
@@ -354,12 +360,6 @@
    "piece": "Slope Brick 45 2x2",
    "color": "Black",
    "swatch": "#1b2a34"
-  },
-  {
-   "count": 31,
-   "piece": "Plate 1x1 Round with 3 Leaves",
-   "color": "Green",
-   "swatch": "#00852b"
   },
   {
    "count": 31,
@@ -452,12 +452,6 @@
    "swatch": "#fcfcfc"
   },
   {
-   "count": 24,
-   "piece": "Plate 1x1 Round",
-   "color": "Green",
-   "swatch": "#00852b"
-  },
-  {
    "count": 22,
    "piece": "Plate 1x1 Round",
    "color": "Red",
@@ -489,9 +483,21 @@
   },
   {
    "count": 19,
+   "piece": "Plate 1x1 with 5 Petals",
+   "color": "Green",
+   "swatch": "#00852b"
+  },
+  {
+   "count": 19,
    "piece": "Brick 1x1",
    "color": "Tan",
    "swatch": "#d7ba8c"
+  },
+  {
+   "count": 19,
+   "piece": "Plate 4x4",
+   "color": "White",
+   "swatch": "#f4f4f4"
   },
   {
    "count": 19,
@@ -504,6 +510,12 @@
    "piece": "Tile 1x1 with Groove",
    "color": "Red",
    "swatch": "#b40000"
+  },
+  {
+   "count": 18,
+   "piece": "Plate 1x1 Round with 3 Leaves",
+   "color": "Green",
+   "swatch": "#00852b"
   },
   {
    "count": 18,
@@ -564,12 +576,6 @@
    "piece": "Tile 1x1 with Groove",
    "color": "Dark Blue",
    "swatch": "#19325a"
-  },
-  {
-   "count": 15,
-   "piece": "Plate 1x1 Round with 3 Leaves",
-   "color": "Sand Green",
-   "swatch": "#708e7c"
   },
   {
    "count": 15,
@@ -732,12 +738,6 @@
    "piece": "Plate 2x4",
    "color": "Black",
    "swatch": "#1b2a34"
-  },
-  {
-   "count": 11,
-   "piece": "Plate 4x4",
-   "color": "White",
-   "swatch": "#f4f4f4"
   },
   {
    "count": 11,
@@ -1206,12 +1206,6 @@
    "piece": "Plate 1x2",
    "color": "Dark Tan",
    "swatch": "#897d62"
-  },
-  {
-   "count": 4,
-   "piece": "Plate 4x8",
-   "color": "White",
-   "swatch": "#f4f4f4"
   },
   {
    "count": 4,
@@ -1833,6 +1827,12 @@
   },
   {
    "count": 2,
+   "piece": "Plate 6x6",
+   "color": "Medium Nougat",
+   "swatch": "#aa7d55"
+  },
+  {
+   "count": 2,
    "piece": "Plate 2x2 Round with Reduced Axlehole",
    "color": "Dark Bluish Gray",
    "swatch": "#646464"
@@ -1917,6 +1917,12 @@
   },
   {
    "count": 1,
+   "piece": "Brick 1x1x3",
+   "color": "Tan",
+   "swatch": "#d7ba8c"
+  },
+  {
+   "count": 1,
    "piece": "Tile 1x4 with Groove",
    "color": "Black",
    "swatch": "#1b2a34"
@@ -1944,12 +1950,6 @@
    "piece": "Plate 2x12",
    "color": "Light Bluish Gray",
    "swatch": "#969696"
-  },
-  {
-   "count": 1,
-   "piece": "Brick 1x1x5 with Hollow Stud",
-   "color": "Tan",
-   "swatch": "#d7ba8c"
   },
   {
    "count": 1,
@@ -2079,12 +2079,6 @@
   },
   {
    "count": 1,
-   "piece": "Plate 6x12",
-   "color": "Medium Nougat",
-   "swatch": "#aa7d55"
-  },
-  {
-   "count": 1,
    "piece": "Plate 4x6",
    "color": "Dark Tan",
    "swatch": "#897d62"
@@ -2112,12 +2106,6 @@
    "piece": "Plate 2x8",
    "color": "Light Bluish Gray",
    "swatch": "#969696"
-  },
-  {
-   "count": 1,
-   "piece": "Cylinder 2x2 with Dome Top with Axle Hole and Blocked Stud",
-   "color": "Black",
-   "swatch": "#1b2a34"
   },
   {
    "count": 1,
@@ -2346,6 +2334,12 @@
    "piece": "Plate 8x16",
    "color": "Medium Nougat",
    "swatch": "#aa7d55"
+  },
+  {
+   "count": 1,
+   "piece": "Cone 2x2 Truncated",
+   "color": "Black",
+   "swatch": "#1b2a34"
   }
  ],
  "notes": [
