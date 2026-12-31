@@ -803,6 +803,24 @@ fieldset { border: 0; padding: 0; margin: 0 0 16px; }
 .peel label { display: block; font-size: 14px; font-weight: 500; margin-bottom: 8px; }
 .peel input[type=range] { width: 100%; accent-color: var(--accent); }
 
+/* The description with the building film beside it, on the same two columns as
+   the model and its parts below; on a phone the film comes under the words. */
+.with-film { display: grid; grid-template-columns: 1.08fr .92fr; gap: 28px; align-items: start; margin-bottom: 28px; }
+.with-film .lead { margin: 0; }
+.film { margin: 6px 0 0; min-width: 0; }
+.film-play { position: relative; display: block; border-radius: var(--radius); overflow: hidden; }
+.film-play img, .film iframe { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0; border-radius: var(--radius); background: var(--card); }
+.film-button {
+  position: absolute; top: 50%; left: 50%; width: 72px; height: 72px; margin: -36px 0 0 -36px;
+  display: grid; place-items: center; border-radius: 50%; background: #055935; color: #fff;
+  border: 3px solid #fff; box-shadow: 0 4px 16px rgba(0, 0, 0, .3);
+}
+.film-play:hover .film-button { background: #07713f; }
+.film-play:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.film figcaption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+.film figcaption strong { display: block; font-size: 16px; color: var(--ink); }
+@media (max-width: 860px) { .with-film { grid-template-columns: 1fr; gap: 20px; } }
+
 /* A colour is worth showing rather than naming: "Dark Orange" means nothing
    until it is next to "Medium Nougat". */
 .chip {

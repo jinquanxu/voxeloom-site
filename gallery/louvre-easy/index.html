@@ -25,7 +25,7 @@
 <link rel="manifest" href="/assets/manifest.json">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4eee3">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#16140f">
-<link rel="stylesheet" href="/assets/app.css?v=f318e76f03">
+<link rel="stylesheet" href="/assets/app.css?v=0c44da2a72">
 </head>
 <body>
 
@@ -57,7 +57,17 @@
   <div class="wrap">
     <p class="eyebrow"><a href="/gallery">Gallery</a> · The Louvre, Easy-Build Edition</p>
     <h1 class="page-title">The Louvre, Easy-Build Edition</h1>
-    <p class="lead">The Louvre in Paris in real LEGO parts, an original design about 77 centimeters wide, in fewer than half the pieces of our first one. Our designers drew it afresh with larger parts, so there is less to sort, and no step has more than twelve pieces. The great glass pyramid stands in its courtyard with three small ones around it, between dark blue pools with fountains playing. Lift it off to find the turning stair and the visitors inside. Behind it is the palace: the clock pavilion with its columns, statues and square slate dome, and a wing on either side with an open arcade and a row of dormer windows. A gift for anyone who loves Paris, or art, and would like a gentler build. The back is a plain wall, so it sits neatly on a shelf or against a wall.</p>
+    <div class="with-film">
+      <p class="lead">The Louvre in Paris in real LEGO parts, an original design about 77 centimeters wide, in fewer than half the pieces of our first one. Our designers drew it afresh with larger parts, so there is less to sort, and no step has more than twelve pieces. The great glass pyramid stands in its courtyard with three small ones around it, between dark blue pools with fountains playing. Lift it off to find the turning stair and the visitors inside. Behind it is the palace: the clock pavilion with its columns, statues and square slate dome, and a wing on either side with an open arcade and a row of dormer windows. A gift for anyone who loves Paris, or art, and would like a gentler build. The back is a plain wall, so it sits neatly on a shelf or against a wall.</p>
+      <figure class="film">
+        <a class="film-play" href="https://www.youtube.com/watch?v=PpwopilDbcw" target="_blank" rel="noopener" data-film="PpwopilDbcw" aria-label="Play the building film of The Louvre, Easy-Build Edition, 74 minutes, on YouTube">
+          <img src="/img/louvre-easy/film.jpg" width="960" height="540" alt="The great glass pyramid being lowered over its stair, in front of the palace">
+          <span class="film-button" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+        </a>
+        <figcaption><strong>Watch it go together, piece by piece</strong>
+          The full building film, 74 minutes, no sound. It plays from YouTube, which sets its own cookies once you press play.</figcaption>
+      </figure>
+    </div>
     
 
     <div class="stage flip">
@@ -145,5 +155,21 @@
 </script>
 <script src="/assets/model.js?v=a4cfe313c2"></script>
 <script src="/assets/menu.js?v=7c394d36df" defer></script>
+<script>
+document.querySelectorAll('a[data-film]').forEach(function (a) {
+  a.addEventListener('click', function (e) {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + a.dataset.film + '?autoplay=1&rel=0&playsinline=1';
+    f.title = a.getAttribute('aria-label').replace(/^Play the/, 'The');
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    a.replaceWith(f);
+    f.focus();
+  });
+});
+</script>
 </body>
 </html>
